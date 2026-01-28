@@ -1,0 +1,21 @@
+.carousel-item img {
+    height: 400px; /* Adjust this value to your preferred height */
+    object-fit: cover; /* This crops the image so it doesn't look stretched */
+}
+.contact-hero {
+  height: 350px;
+ 
+}
+
+.contact-hero h1 {
+  font-size: 48px;
+}
+
+form .form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+section h5 {
+  font-weight: 600;
+}

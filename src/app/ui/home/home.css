@@ -1,0 +1,76 @@
+
+  p{
+text-align: center;
+font-size: 30px;
+}
+    .carousel-item img {
+    height: 400px; 
+    object-fit: cover;
+    }
+
+
+    .industries-section {
+  padding: 60px 40px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.industries-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.industry-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 25px 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+
+  .industries-hero {
+    background: url('https://images.unsplash.com/photo-1581090700227-1e37b190418e') center/cover no-repeat;
+    padding: 80px 0;
+  }
+
+  .industries-hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 40, 90, 0.65);
+  }
+
+  .industry-item i {
+    font-size: 40px;
+    color: #4a8fd8;
+  }
+
+  .industry-item p {
+    margin-top: 10px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+  }
+
+  .industry-item {
+    transition: 0.3s ease;
+  }
+
+  .industry-item:hover {
+    transform: translateY(-6px);
+  }
+
+  .industry-item:hover i {
+    color: #0d6efd;
+  }

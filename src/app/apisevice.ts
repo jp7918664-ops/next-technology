@@ -1,0 +1,20 @@
+import { HttpClient } from '@angular/common/http';
+import { Injectable } from '@angular/core';
+
+@Injectable({
+  providedIn: 'root',
+})
+export class Apisevice {
+  
+
+  constructor(private http:HttpClient){}
+  getproduct(){
+    return this.http.get("https://fakestoreapi.com/products")
+
+  }
+
+getsingleProducts(id:string){
+  return this.http.get(`https://fakestoreapi.com/products/${id}`);
+}
+
+}

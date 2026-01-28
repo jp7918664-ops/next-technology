@@ -1,0 +1,13 @@
+img{
+    width: 500px;
+    height: auto;
+}
+p{
+    color: rgb(21, 0, 255);
+}
+
+h1{
+    text-align: center;
+    color: blue;
+    font-size: large;
+}
